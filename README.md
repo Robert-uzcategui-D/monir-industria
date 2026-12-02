@@ -2,8 +2,8 @@
 > **Documento Maestro de Continuidad y Memoria Operativa para Desarrolladores y Agentes de IA**  
 > *Versión:* 2.0 (Checkpoints de Producción)  
 > *Ramas:* `main` (Desarrollo) | `gh-pages` (Producción en Vivo)  
-> *Sitio Web Oficial en Vivo:* [https://robertmoya217-png.github.io/monir-industria/](https://robertmoya217-png.github.io/monir-industria/)  
-> *Repositorio:* [https://github.com/robertmoya217-png/monir-industria.git](https://github.com/robertmoya217-png/monir-industria.git)
+> *Sitio Web Oficial en Vivo:* [https://robert-uzcategui-d.github.io/monir-industria/](https://robert-uzcategui-d.github.io/monir-industria/)  
+> *Repositorio:* [https://github.com/Robert-uzcategui-D/monir-industria.git](https://github.com/Robert-uzcategui-D/monir-industria.git)
 
 ---
 
